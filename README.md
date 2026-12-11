@@ -23,13 +23,15 @@ Photographs and logos live in `/assets/` as AVIF and WebP, with a JPEG or PNG fa
 
 ## Public wording
 
+No references to AI on this site (owner's rule).
+
 Published figures include 3.37 billion people still unreached, 5.2 million books given to people responding to the call to follow Jesus (in Ethiopia, India, Kenya and Indonesia, in languages including Amharic, Oromo and Swahili; never 'decisions' or 'salvations'), and Joshua Campaign began in Ethiopia in 1998, together with the earlier public lines restored on 27 Oct 2026: an earlier milestone of more than 3.8 million books given, 25 years of ministry (1998 start; 2023 was the 25th year), tens of thousands responding, Ethiopia’s evangelical share from about 2% around 1992 to about 20%, and campaign meetings reaching hundreds of thousands in a year. The conviction line is “give every person one chance to hear the Gospel.” Do not write “finish the Great Commission.” Do not add worker names, locations, teams or photos for creative-access fields. The Ethiopia planting names already on `/mission/` stay.
 
 ## How it deploys
 
 - Source of truth for this repository is `main`. Vercel project `joshuacampaign-info` deploys from this repo.
 - Pull requests get a Vercel preview. Do not promote a preview or change DNS from a content edit.
-- A pull request runs `.github/scripts/site_check.py`, which checks page weight, canonical URLs, JSON-LD, internal links, image markup, robots and the sitemap.
+- A pull request runs `.github/scripts/site_check.py` (page weight, canonical URLs, JSON-LD, internal links, image markup, robots and the sitemap) and `.github/scripts/check_no_ai.py` (published wording).
 
 ## Domains & DNS
 
