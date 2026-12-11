@@ -1,0 +1,12 @@
+# False positives for .github/scripts/check_no_ai.py
+#
+# One case-insensitive regular expression per line. It suppresses a hit only
+# when it overlaps that hit in the extracted text (page copy and metadata,
+# not the raw markup). A leading path and "::" limit the rule to one file,
+# relative to the repo root, with forward slashes.
+#
+# Keep each pattern as narrow as the real exception.
+#
+# Examples (these lines are comments and do nothing):
+# history/index.html::\bClaude Monet\b
+# \bgenerative grammar\b
